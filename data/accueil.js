@@ -1,1 +1,1 @@
-window.ACCUEIL = {"date": "2026-11-29", "emplois": 2871, "six_metiers": 793, "metiers_suivis": 22};
+window.ACCUEIL = {"date": "2026-11-30", "emplois": 2882, "six_metiers": 792, "metiers_suivis": 22};
